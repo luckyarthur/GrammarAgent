@@ -4,7 +4,7 @@ An iPhone app for practicing English grammar with two on-device coaches. The cou
 
 ## Run the app
 
-1. Unzip the folder and open **PocketGrammar.xcodeproj** in Xcode. The standalone Package.swift only builds the study core and its tests.
+1. open **PocketGrammar.xcodeproj** in Xcode. The standalone Package.swift only builds the study core and its tests.
 2. Let Xcode resolve the Swift packages. The project targets iOS 26.0 and Swift 6. The dependency versions were chosen with Xcode 26.3 in mind. Use an Xcode release that supports your iPhone’s iOS version. The first build needs internet access and can take several minutes.
 3. Select the **PocketGrammar** app target. Under **Signing & Capabilities**, choose your development team and give the app a unique bundle identifier. For device tests, also set the team on **PocketGrammarTests**.
 4. Choose the **PocketGrammar** scheme and your physical iPhone, then press **Command–R**. If Xcode asks about a package macro, review the MLX package and its tokenizer macro before enabling it. If Xcode reports a missing Metal toolchain, install that component from Xcode settings.
