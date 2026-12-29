@@ -1,0 +1,514 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		ABAC0000000000000000002D /* CoachScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000001 /* CoachScreen.swift */; };
+		ABAC0000000000000000002E /* ModelCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000002 /* ModelCenter.swift */; };
+		ABAC0000000000000000002F /* ModelSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000003 /* ModelSettings.swift */; };
+		ABAC00000000000000000030 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000004 /* Theme.swift */; };
+		ABAC00000000000000000031 /* AppleTutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000005 /* AppleTutor.swift */; };
+		ABAC00000000000000000035 /* PocketGrammarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000009 /* PocketGrammarApp.swift */; };
+		ABAC00000000000000000036 /* PracticeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC0000000000000000000A /* PracticeScreen.swift */; };
+		ABAC00000000000000000037 /* ReviewScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC0000000000000000000B /* ReviewScreen.swift */; };
+		ABAC00000000000000000038 /* StudyHome.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC0000000000000000000C /* StudyHome.swift */; };
+		ABAC00000000000000000039 /* StudyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC0000000000000000000D /* StudyStore.swift */; };
+		ABAC0000000000000000003A /* Coaching.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC0000000000000000000E /* Coaching.swift */; };
+		ABAC0000000000000000003B /* Course.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC0000000000000000000F /* Course.swift */; };
+		ABAC0000000000000000003C /* StudyProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000010 /* StudyProgress.swift */; };
+		ABAC0000000000000000003E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000013 /* Assets.xcassets */; };
+		ABAC0000000000000000003F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000014 /* PrivacyInfo.xcprivacy */; };
+		ABAC00000000000000000040 /* Course.json in Resources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000015 /* Course.json */; };
+		ABAC0000000000000000004A /* AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000011 /* AppTests.swift */; };
+		ABAC0000000000000000004B /* StudyCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABAC00000000000000000012 /* StudyCoreTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ABAC00000000000000000053 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ABAC00000000000000000052 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ABAC00000000000000000049;
+			remoteInfo = PocketGrammar;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		ABAC00000000000000000001 /* CoachScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoachScreen.swift; sourceTree = "<group>"; };
+		ABAC00000000000000000002 /* ModelCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelCenter.swift; sourceTree = "<group>"; };
+		ABAC00000000000000000003 /* ModelSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelSettings.swift; sourceTree = "<group>"; };
+		ABAC00000000000000000004 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		ABAC00000000000000000005 /* AppleTutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleTutor.swift; sourceTree = "<group>"; };
+		ABAC00000000000000000009 /* PocketGrammarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PocketGrammarApp.swift; sourceTree = "<group>"; };
+		ABAC0000000000000000000A /* PracticeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeScreen.swift; sourceTree = "<group>"; };
+		ABAC0000000000000000000B /* ReviewScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewScreen.swift; sourceTree = "<group>"; };
+		ABAC0000000000000000000C /* StudyHome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyHome.swift; sourceTree = "<group>"; };
+		ABAC0000000000000000000D /* StudyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyStore.swift; sourceTree = "<group>"; };
+		ABAC0000000000000000000E /* Coaching.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coaching.swift; sourceTree = "<group>"; };
+		ABAC0000000000000000000F /* Course.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Course.swift; sourceTree = "<group>"; };
+		ABAC00000000000000000010 /* StudyProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyProgress.swift; sourceTree = "<group>"; };
+		ABAC00000000000000000011 /* AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTests.swift; sourceTree = "<group>"; };
+		ABAC00000000000000000012 /* StudyCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyCoreTests.swift; sourceTree = "<group>"; };
+		ABAC00000000000000000013 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		ABAC00000000000000000014 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		ABAC00000000000000000015 /* Course.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Course.json; sourceTree = "<group>"; };
+		ABAC00000000000000000016 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		ABAC00000000000000000017 /* PocketGrammar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PocketGrammar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ABAC00000000000000000018 /* PocketGrammarTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PocketGrammarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		ABAC00000000000000000047 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABAC0000000000000000004E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ABAC00000000000000000019 /* Coach */ = {
+			isa = PBXGroup;
+			children = (
+				ABAC00000000000000000001 /* CoachScreen.swift */,
+				ABAC00000000000000000002 /* ModelCenter.swift */,
+				ABAC00000000000000000003 /* ModelSettings.swift */,
+			);
+			path = Coach;
+			sourceTree = "<group>";
+		};
+		ABAC0000000000000000001A /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				ABAC00000000000000000004 /* Theme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		ABAC0000000000000000001B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				ABAC00000000000000000005 /* AppleTutor.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		ABAC0000000000000000001C /* Study */ = {
+			isa = PBXGroup;
+			children = (
+				ABAC0000000000000000000A /* PracticeScreen.swift */,
+				ABAC0000000000000000000B /* ReviewScreen.swift */,
+				ABAC0000000000000000000C /* StudyHome.swift */,
+				ABAC0000000000000000000D /* StudyStore.swift */,
+			);
+			path = Study;
+			sourceTree = "<group>";
+		};
+		ABAC0000000000000000001D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				ABAC00000000000000000019 /* Coach */,
+				ABAC0000000000000000001A /* Design */,
+				ABAC0000000000000000001B /* Models */,
+				ABAC00000000000000000009 /* PocketGrammarApp.swift */,
+				ABAC0000000000000000001C /* Study */,
+				ABAC00000000000000000013 /* Assets.xcassets */,
+				ABAC00000000000000000014 /* PrivacyInfo.xcprivacy */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		ABAC0000000000000000001E /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				ABAC00000000000000000022 /* StudyCore */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		ABAC0000000000000000001F /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				ABAC00000000000000000023 /* AppTests */,
+				ABAC00000000000000000024 /* StudyCoreTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		ABAC00000000000000000020 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ABAC00000000000000000017 /* PocketGrammar.app */,
+				ABAC00000000000000000018 /* PocketGrammarTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ABAC00000000000000000021 = {
+			isa = PBXGroup;
+			children = (
+				ABAC0000000000000000001D /* App */,
+				ABAC0000000000000000001E /* Sources */,
+				ABAC0000000000000000001F /* Tests */,
+				ABAC00000000000000000016 /* README.md */,
+				ABAC00000000000000000020 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ABAC00000000000000000022 /* StudyCore */ = {
+			isa = PBXGroup;
+			children = (
+				ABAC0000000000000000000E /* Coaching.swift */,
+				ABAC0000000000000000000F /* Course.swift */,
+				ABAC00000000000000000010 /* StudyProgress.swift */,
+				ABAC00000000000000000015 /* Course.json */,
+			);
+			path = StudyCore;
+			sourceTree = "<group>";
+		};
+		ABAC00000000000000000023 /* AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				ABAC00000000000000000011 /* AppTests.swift */,
+			);
+			path = AppTests;
+			sourceTree = "<group>";
+		};
+		ABAC00000000000000000024 /* StudyCoreTests */ = {
+			isa = PBXGroup;
+			children = (
+				ABAC00000000000000000012 /* StudyCoreTests.swift */,
+			);
+			path = StudyCoreTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		ABAC00000000000000000049 /* PocketGrammar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ABAC00000000000000000048 /* Build configuration list for PBXNativeTarget "PocketGrammar" */;
+			buildPhases = (
+				ABAC0000000000000000003D /* Sources */,
+				ABAC00000000000000000041 /* Resources */,
+				ABAC00000000000000000047 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PocketGrammar;
+			packageProductDependencies = (
+			);
+			productName = PocketGrammar;
+			productReference = ABAC00000000000000000017 /* PocketGrammar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		ABAC00000000000000000051 /* PocketGrammarTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ABAC0000000000000000004F /* Build configuration list for PBXNativeTarget "PocketGrammarTests" */;
+			buildPhases = (
+				ABAC0000000000000000004C /* Sources */,
+				ABAC0000000000000000004D /* Resources */,
+				ABAC0000000000000000004E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ABAC00000000000000000050 /* PBXTargetDependency */,
+			);
+			name = PocketGrammarTests;
+			packageProductDependencies = (
+			);
+			productName = PocketGrammarTests;
+			productReference = ABAC00000000000000000018 /* PocketGrammarTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ABAC00000000000000000052 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					ABAC00000000000000000049 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					ABAC00000000000000000051 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = ABAC00000000000000000049;
+					};
+				};
+			};
+			buildConfigurationList = ABAC00000000000000000054 /* Build configuration list for PBXProject "PocketGrammarApple" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ABAC00000000000000000021;
+			packageReferences = (
+			);
+			productRefGroup = ABAC00000000000000000020 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				ABAC00000000000000000049 /* PocketGrammar */,
+				ABAC00000000000000000051 /* PocketGrammarTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		ABAC00000000000000000041 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABAC0000000000000000003E /* Assets.xcassets in Resources */,
+				ABAC0000000000000000003F /* PrivacyInfo.xcprivacy in Resources */,
+				ABAC00000000000000000040 /* Course.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABAC0000000000000000004D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ABAC0000000000000000003D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABAC0000000000000000002D /* CoachScreen.swift in Sources */,
+				ABAC0000000000000000002E /* ModelCenter.swift in Sources */,
+				ABAC0000000000000000002F /* ModelSettings.swift in Sources */,
+				ABAC00000000000000000030 /* Theme.swift in Sources */,
+				ABAC00000000000000000031 /* AppleTutor.swift in Sources */,
+				ABAC00000000000000000035 /* PocketGrammarApp.swift in Sources */,
+				ABAC00000000000000000036 /* PracticeScreen.swift in Sources */,
+				ABAC00000000000000000037 /* ReviewScreen.swift in Sources */,
+				ABAC00000000000000000038 /* StudyHome.swift in Sources */,
+				ABAC00000000000000000039 /* StudyStore.swift in Sources */,
+				ABAC0000000000000000003A /* Coaching.swift in Sources */,
+				ABAC0000000000000000003B /* Course.swift in Sources */,
+				ABAC0000000000000000003C /* StudyProgress.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABAC0000000000000000004C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABAC0000000000000000004A /* AppTests.swift in Sources */,
+				ABAC0000000000000000004B /* StudyCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		ABAC00000000000000000050 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ABAC00000000000000000049 /* PocketGrammar */;
+			targetProxy = ABAC00000000000000000053 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		ABAC00000000000000000055 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		ABAC00000000000000000056 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pocket Grammar";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.pocketgrammar.local.pg838074bf0949;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		ABAC00000000000000000057 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.pocketgrammar.local.pg838074bf0949.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PocketGrammar.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PocketGrammar";
+			};
+			name = Debug;
+		};
+		ABAC00000000000000000058 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ABAC00000000000000000059 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Pocket Grammar";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.pocketgrammar.local.pg838074bf0949;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		ABAC0000000000000000005A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.pocketgrammar.local.pg838074bf0949.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PocketGrammar.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PocketGrammar";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		ABAC00000000000000000048 /* Build configuration list for PBXNativeTarget "PocketGrammar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABAC00000000000000000056 /* Debug */,
+				ABAC00000000000000000059 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ABAC0000000000000000004F /* Build configuration list for PBXNativeTarget "PocketGrammarTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABAC00000000000000000057 /* Debug */,
+				ABAC0000000000000000005A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ABAC00000000000000000054 /* Build configuration list for PBXProject "PocketGrammarApple" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABAC00000000000000000055 /* Debug */,
+				ABAC00000000000000000058 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ABAC00000000000000000052 /* Project object */;
+}

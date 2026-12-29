@@ -1,0 +1,784 @@
+[
+  {
+    "title": "Past or present perfect?",
+    "id": "past",
+    "level": "A2",
+    "icon": "clock.arrow.circlepath",
+    "rule": "Use the simple past for a finished time. Use have or has + past participle for experiences up to now or situations that are still true.",
+    "example": "I sent the new build yesterday.",
+    "note": "Yesterday is over. Compare it with “I’ve sent three builds so far today.”",
+    "items": [
+      {
+        "id": "past-1",
+        "gap": "I ___ the new build yesterday.",
+        "answer": "sent",
+        "distractors": [
+          "have sent",
+          "send"
+        ],
+        "reason": "Yesterday places the action in a finished past period, so use sent.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "past-2",
+        "gap": "We ___ here since 2021, and we still love it.",
+        "answer": "have lived",
+        "distractors": [
+          "lived",
+          "are living"
+        ],
+        "reason": "Since 2021 gives a starting point. We still live here, so the period continues now.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "past-3",
+        "gap": "Maya ___ the team last March.",
+        "answer": "joined",
+        "distractors": [
+          "has joined",
+          "joins"
+        ],
+        "reason": "Last March is a finished time. The simple past of join is joined.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "past-4",
+        "gap": "This is the first time I have ___ a horse.",
+        "answer": "ridden",
+        "distractors": [],
+        "reason": "Have needs the past participle. The three forms are ride, rode, ridden.",
+        "cue": "Past participle of ride",
+        "alternates": []
+      },
+      {
+        "id": "past-5",
+        "gap": "When did you ___ home last night?",
+        "answer": "get",
+        "distractors": [],
+        "reason": "Did already carries the past tense. Use the base form after it.",
+        "cue": "Use the verb get",
+        "alternates": []
+      }
+    ]
+  },
+  {
+    "title": "A, an or the?",
+    "id": "articles",
+    "level": "A1",
+    "icon": "textformat",
+    "rule": "Use a or an to introduce one countable thing. Choose an before a vowel sound. Use the when the listener can identify the thing you mean.",
+    "example": "I saw a cat. The cat was asleep.",
+    "note": "The second sentence points back to the cat you already know about.",
+    "items": [
+      {
+        "id": "articles-1",
+        "gap": "We need ___ umbrella. Any color will do.",
+        "answer": "an",
+        "distractors": [
+          "a",
+          "some"
+        ],
+        "reason": "Umbrella starts with a vowel sound and means one countable thing here.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "articles-2",
+        "gap": "I borrowed a book. ___ book has a blue cover.",
+        "answer": "The",
+        "distractors": [
+          "An",
+          "A"
+        ],
+        "reason": "The second sentence refers to the specific book just mentioned.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "articles-3",
+        "gap": "My sister is ___ university student.",
+        "answer": "a",
+        "distractors": [
+          "an",
+          "some"
+        ],
+        "reason": "University starts with the consonant sound in you. Choose a based on sound.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "articles-4",
+        "gap": "Could you give me ___ honest answer?",
+        "answer": "an",
+        "distractors": [],
+        "reason": "The h is silent in honest, so the first sound is a vowel.",
+        "cue": "Choose a or an",
+        "alternates": []
+      },
+      {
+        "id": "articles-5",
+        "gap": "This is ___ tallest tree in our garden.",
+        "answer": "the",
+        "distractors": [],
+        "reason": "The superlative tallest identifies a particular tree within the garden.",
+        "cue": "Use a, an or the",
+        "alternates": []
+      }
+    ]
+  },
+  {
+    "title": "Subjects and verbs",
+    "id": "agreement",
+    "level": "A1",
+    "icon": "person.2.fill",
+    "rule": "In the simple present, add -s to most verbs with he, she or it. Find the main subject before you choose the verb.",
+    "example": "The box of postcards belongs to Sam.",
+    "note": "Box is singular. The nearby plural noun postcards does not control the verb.",
+    "items": [
+      {
+        "id": "agreement-1",
+        "gap": "My neighbor ___ fresh bread every morning.",
+        "answer": "bakes",
+        "distractors": [
+          "bake",
+          "baking"
+        ],
+        "reason": "Neighbor is singular. The present-tense verb takes -s.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "agreement-2",
+        "gap": "The keys to my car ___ on the table.",
+        "answer": "are",
+        "distractors": [
+          "is",
+          "am"
+        ],
+        "reason": "Keys is the plural subject. Car is part of the phrase that describes the keys.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "agreement-3",
+        "gap": "Each of these lessons ___ five questions.",
+        "answer": "has",
+        "distractors": [
+          "have",
+          "having"
+        ],
+        "reason": "Each takes a singular verb, even before a phrase with a plural noun.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "agreement-4",
+        "gap": "Leo and Mina ___ to work together every day.",
+        "answer": "walk",
+        "distractors": [],
+        "reason": "Two people joined by and make a plural subject. Use the base form walk.",
+        "cue": "Simple present of walk",
+        "alternates": []
+      },
+      {
+        "id": "agreement-5",
+        "gap": "My brother ___ not eat meat.",
+        "answer": "does",
+        "distractors": [],
+        "reason": "Use does with a singular third-person subject in a simple present negative.",
+        "cue": "Choose do or does",
+        "alternates": []
+      }
+    ]
+  },
+  {
+    "title": "Time prepositions",
+    "id": "time",
+    "level": "A1",
+    "icon": "calendar",
+    "rule": "Use at for a clock time, on for a day or date and in for a month, year or a general part of the day.",
+    "example": "We meet at eight on Fridays.",
+    "note": "At answers the clock question. On identifies the day.",
+    "items": [
+      {
+        "id": "time-1",
+        "gap": "The concert starts ___ 7:30 p.m.",
+        "answer": "at",
+        "distractors": [
+          "on",
+          "in"
+        ],
+        "reason": "7:30 p.m. is a precise clock time, so use at.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "time-2",
+        "gap": "The library closes early ___ Wednesdays.",
+        "answer": "on",
+        "distractors": [
+          "in",
+          "at"
+        ],
+        "reason": "Use on for named days, including recurring ones.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "time-3",
+        "gap": "The museum opened ___ 1998.",
+        "answer": "in",
+        "distractors": [
+          "on",
+          "at"
+        ],
+        "reason": "A year is a period of time, so use in.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "time-4",
+        "gap": "My train leaves ___ Monday morning.",
+        "answer": "on",
+        "distractors": [],
+        "reason": "Use on with a specific day plus a part of the day.",
+        "cue": "Use in, on or at",
+        "alternates": []
+      },
+      {
+        "id": "time-5",
+        "gap": "I study best ___ the evening.",
+        "answer": "in",
+        "distractors": [],
+        "reason": "Use in the evening when no specific day is named.",
+        "cue": "Use in, on or at",
+        "alternates": []
+      }
+    ]
+  },
+  {
+    "title": "Much, many or a few?",
+    "id": "quantity",
+    "level": "A2",
+    "icon": "square.grid.2x2.fill",
+    "rule": "Use many and a few with plural countable nouns. Use much and a little with uncountable nouns.",
+    "example": "We have a few chairs and a little space.",
+    "note": "You can count the chairs. Space here describes an amount of room.",
+    "items": [
+      {
+        "id": "quantity-1",
+        "gap": "How ___ information did you find?",
+        "answer": "much",
+        "distractors": [
+          "many",
+          "a few"
+        ],
+        "reason": "Information is uncountable. To count it, say pieces of information.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "quantity-2",
+        "gap": "There are only ___ tickets left.",
+        "answer": "a few",
+        "distractors": [
+          "a little",
+          "much"
+        ],
+        "reason": "Tickets are countable. A few means a small number.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "quantity-3",
+        "gap": "We don’t have ___ time before the train leaves.",
+        "answer": "much",
+        "distractors": [
+          "many",
+          "a few"
+        ],
+        "reason": "Time here describes an amount, so use much in this negative sentence.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "quantity-4",
+        "gap": "How ___ people came to the meeting?",
+        "answer": "many",
+        "distractors": [],
+        "reason": "People is a countable plural noun. Ask how many.",
+        "cue": "Use much or many",
+        "alternates": []
+      },
+      {
+        "id": "quantity-5",
+        "gap": "Please add a ___ milk to my coffee.",
+        "answer": "little",
+        "distractors": [],
+        "reason": "Milk is uncountable. A little means a small amount.",
+        "cue": "Use few or little",
+        "alternates": []
+      }
+    ]
+  },
+  {
+    "title": "Making comparisons",
+    "id": "comparisons",
+    "level": "A2",
+    "icon": "arrow.left.arrow.right",
+    "rule": "Use a comparative with than to compare two things. Use a superlative to pick out one member of a group. Use as + base adjective + as for equality.",
+    "example": "The train is faster than the bus.",
+    "note": "Fast is a short adjective. Its comparative adds -er.",
+    "items": [
+      {
+        "id": "comparisons-1",
+        "gap": "This route is ___ than the old one.",
+        "answer": "shorter",
+        "distractors": [
+          "shortest",
+          "as short"
+        ],
+        "reason": "Than signals a comparison between two routes. Add -er to short.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "comparisons-2",
+        "gap": "Of all six rooms, this is the ___ comfortable.",
+        "answer": "most",
+        "distractors": [
+          "more",
+          "much"
+        ],
+        "reason": "You are choosing one room from the entire group, so use most comfortable.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "comparisons-3",
+        "gap": "My backpack is as ___ as yours.",
+        "answer": "heavy",
+        "distractors": [
+          "heavier",
+          "heaviest"
+        ],
+        "reason": "Between two uses of as, use the base adjective heavy.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "comparisons-4",
+        "gap": "Your second draft is ___ than your first.",
+        "answer": "better",
+        "distractors": [],
+        "reason": "Good has an irregular comparative, better.",
+        "cue": "Comparative of good",
+        "alternates": []
+      },
+      {
+        "id": "comparisons-5",
+        "gap": "That was the ___ day of our entire trip.",
+        "answer": "worst",
+        "distractors": [],
+        "reason": "Bad has the irregular forms bad, worse and worst. Here you need the superlative.",
+        "cue": "Superlative of bad",
+        "alternates": []
+      }
+    ]
+  },
+  {
+    "title": "Verbs that follow verbs",
+    "id": "verbs",
+    "level": "B1",
+    "icon": "link",
+    "rule": "Some verbs take an -ing form. Others take to + a base verb. Learn a short phrase with each verb, such as enjoy reading or decide to leave.",
+    "example": "She avoids checking email at dinner.",
+    "note": "Avoid takes an -ing form. A different verb can change the pattern.",
+    "items": [
+      {
+        "id": "verbs-1",
+        "gap": "I enjoy ___ new recipes.",
+        "answer": "trying",
+        "distractors": [
+          "to try",
+          "try"
+        ],
+        "reason": "Enjoy takes the -ing form when another verb follows it.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "verbs-2",
+        "gap": "They decided ___ the meeting online.",
+        "answer": "to hold",
+        "distractors": [
+          "holding",
+          "hold"
+        ],
+        "reason": "Use decide + to + the base verb to describe a choice.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "verbs-3",
+        "gap": "We look forward to ___ you again.",
+        "answer": "seeing",
+        "distractors": [
+          "see",
+          "saw"
+        ],
+        "reason": "In look forward to, to is a preposition. A verb after it takes the -ing form.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "verbs-4",
+        "gap": "Please avoid ___ during the film.",
+        "answer": "talking",
+        "distractors": [],
+        "reason": "A verb after avoid takes the -ing form.",
+        "cue": "Use the verb talk",
+        "alternates": []
+      },
+      {
+        "id": "verbs-5",
+        "gap": "He promised ___ me after work.",
+        "answer": "to call",
+        "distractors": [],
+        "reason": "Promise takes a to-infinitive. Include both words.",
+        "cue": "Use call in two words",
+        "alternates": []
+      }
+    ]
+  },
+  {
+    "title": "Polite questions",
+    "id": "questions",
+    "level": "B1",
+    "icon": "questionmark.bubble.fill",
+    "rule": "After a phrase like Could you tell me, use statement word order in the embedded question. For a yes-or-no question, add if or whether.",
+    "example": "Do you know where the station is?",
+    "note": "The embedded part puts the subject the station before is.",
+    "items": [
+      {
+        "id": "questions-1",
+        "gap": "Could you tell me where ___?",
+        "answer": "the bus stops",
+        "distractors": [
+          "does the bus stop",
+          "stops the bus"
+        ],
+        "reason": "Use subject + verb in an embedded question. Omit the extra does.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "questions-2",
+        "gap": "Do you know what time ___?",
+        "answer": "it is",
+        "distractors": [
+          "is it",
+          "does it be"
+        ],
+        "reason": "Place it before is after what time in this indirect question.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "questions-3",
+        "gap": "I wonder ___ the shop is open.",
+        "answer": "whether",
+        "distractors": [
+          "what",
+          "that"
+        ],
+        "reason": "The answer could be yes or no, so whether introduces the embedded question.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "questions-4",
+        "gap": "Could you tell me ___ you’re free tonight?",
+        "answer": "if",
+        "distractors": [],
+        "reason": "Use if or whether to introduce a yes-or-no question.",
+        "cue": "Supply a yes-or-no connector",
+        "alternates": [
+          "whether"
+        ]
+      },
+      {
+        "id": "questions-5",
+        "gap": "Do you know where my glasses ___?",
+        "answer": "are",
+        "distractors": [],
+        "reason": "Glasses is plural. The verb follows the subject inside the question.",
+        "cue": "Present form of be",
+        "alternates": []
+      }
+    ]
+  },
+  {
+    "title": "Real and imagined conditions",
+    "id": "conditionals",
+    "level": "B1",
+    "icon": "arrow.triangle.branch",
+    "rule": "For a real future possibility, use if + present and will + verb. For an imagined situation now, use if + past and would + verb.",
+    "example": "If it rains tomorrow, we’ll stay inside.",
+    "note": "Tomorrow is in the future, but the ordinary if-clause uses rains.",
+    "items": [
+      {
+        "id": "conditionals-1",
+        "gap": "If the train ___ on time, we’ll catch the ferry.",
+        "answer": "arrives",
+        "distractors": [
+          "will arrive",
+          "would arrive"
+        ],
+        "reason": "In a real future condition, use the present simple in the if-clause.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "conditionals-2",
+        "gap": "If I had a balcony, I ___ herbs there.",
+        "answer": "would grow",
+        "distractors": [
+          "will grow",
+          "am growing"
+        ],
+        "reason": "Had introduces an imagined present situation. Use would + grow for its result.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "conditionals-3",
+        "gap": "If you heat ice enough, it ___.",
+        "answer": "melts",
+        "distractors": [
+          "would melt",
+          "melt"
+        ],
+        "reason": "A general fact can use the present simple in both clauses. It takes melts.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "conditionals-4",
+        "gap": "If she ___ early tomorrow, we’ll have breakfast together.",
+        "answer": "comes",
+        "distractors": [],
+        "reason": "She takes comes in the present simple. Will belongs in the result clause.",
+        "cue": "Present simple of come",
+        "alternates": []
+      },
+      {
+        "id": "conditionals-5",
+        "gap": "If I ___ more free time, I would learn Italian.",
+        "answer": "had",
+        "distractors": [],
+        "reason": "Use a past form to describe an imagined situation in the present.",
+        "cue": "Past simple of have",
+        "alternates": []
+      }
+    ]
+  },
+  {
+    "title": "The passive voice",
+    "id": "passive",
+    "level": "B1",
+    "icon": "arrow.triangle.2.circlepath",
+    "rule": "To focus on the thing affected by an action, use be + past participle. Change the form of be to show tense and agreement.",
+    "example": "The invitations were sent on Friday.",
+    "note": "The invitations received the action. The person who sent them is unimportant here.",
+    "items": [
+      {
+        "id": "passive-1",
+        "gap": "These shoes ___ in Spain.",
+        "answer": "are made",
+        "distractors": [
+          "is made",
+          "are making"
+        ],
+        "reason": "Shoes is plural. Use are plus the past participle made to describe their origin.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "passive-2",
+        "gap": "The bridge ___ in 1920.",
+        "answer": "was built",
+        "distractors": [
+          "is built",
+          "was build"
+        ],
+        "reason": "In 1920 indicates a past event. Use was plus the past participle built.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "passive-3",
+        "gap": "The results will ___ tomorrow.",
+        "answer": "be announced",
+        "distractors": [
+          "announced",
+          "be announce"
+        ],
+        "reason": "A future passive uses will + be + past participle.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "passive-4",
+        "gap": "This song was ___ by my sister.",
+        "answer": "written",
+        "distractors": [],
+        "reason": "After was, the passive needs the past participle written.",
+        "cue": "Past participle of write",
+        "alternates": []
+      },
+      {
+        "id": "passive-5",
+        "gap": "The windows have been ___ twice this week.",
+        "answer": "cleaned",
+        "distractors": [],
+        "reason": "Have been + past participle forms the present perfect passive.",
+        "cue": "Use the verb clean",
+        "alternates": []
+      }
+    ]
+  },
+  {
+    "title": "Relative clauses",
+    "id": "clauses",
+    "level": "B2",
+    "icon": "text.insert",
+    "rule": "Relative clauses describe nouns. Use who for people, which for things and whose for possession. Extra information goes between commas.",
+    "example": "My bag, which was already full, split open.",
+    "note": "The clause between commas adds a detail about a bag we can already identify.",
+    "items": [
+      {
+        "id": "clauses-1",
+        "gap": "My aunt, ___ lives nearby, teaches art.",
+        "answer": "who",
+        "distractors": [
+          "which",
+          "that"
+        ],
+        "reason": "Use who for a person in a clause that adds extra information. That cannot introduce this comma clause.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "clauses-2",
+        "gap": "We met a writer ___ novels are set in Seoul.",
+        "answer": "whose",
+        "distractors": [
+          "who",
+          "which"
+        ],
+        "reason": "The novels belong to the writer. Whose marks that relationship.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "clauses-3",
+        "gap": "The printer, ___ we bought in May, has stopped working.",
+        "answer": "which",
+        "distractors": [
+          "that",
+          "who"
+        ],
+        "reason": "A nonessential clause about a thing takes which after the comma.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "clauses-4",
+        "gap": "The café ___ we first met has closed.",
+        "answer": "where",
+        "distractors": [],
+        "reason": "Where connects a place to an event that happened there. It means at which in this sentence.",
+        "cue": "Use where or when",
+        "alternates": []
+      },
+      {
+        "id": "clauses-5",
+        "gap": "I still remember the day ___ we moved here.",
+        "answer": "when",
+        "distractors": [],
+        "reason": "When introduces a clause describing a time, in this case the day of the move.",
+        "cue": "Use where or when",
+        "alternates": []
+      }
+    ]
+  },
+  {
+    "title": "Deductions about the past",
+    "id": "deductions",
+    "level": "B2",
+    "icon": "magnifyingglass",
+    "rule": "Use a modal + have + past participle to judge a past event. Must suggests a strong conclusion, might a possibility and can’t an impossibility.",
+    "example": "The lights are off. They might have gone home.",
+    "note": "Might leaves room for another explanation. They could still be inside.",
+    "items": [
+      {
+        "id": "deductions-1",
+        "gap": "I’m certain she got the message. She ___ it.",
+        "answer": "must have seen",
+        "distractors": [
+          "might see",
+          "must have saw"
+        ],
+        "reason": "For a strong conclusion about the past, use must have plus the past participle seen.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "deductions-2",
+        "gap": "It’s possible I ___ my bag on the bus yesterday.",
+        "answer": "might have left",
+        "distractors": [
+          "might leave",
+          "might have leave"
+        ],
+        "reason": "Might have left signals uncertainty about a past event. Left is the past participle of leave.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "deductions-3",
+        "gap": "He was abroad all week. He ___ at our office here on Tuesday.",
+        "answer": "can’t have been",
+        "distractors": [
+          "must have been",
+          "can’t be"
+        ],
+        "reason": "The evidence rules out his presence on a past day, so use can’t have been.",
+        "cue": null,
+        "alternates": []
+      },
+      {
+        "id": "deductions-4",
+        "gap": "He might have ___ the wrong train.",
+        "answer": "taken",
+        "distractors": [],
+        "reason": "Every modal perfect needs have plus a past participle, here taken.",
+        "cue": "Past participle of take",
+        "alternates": []
+      },
+      {
+        "id": "deductions-5",
+        "gap": "They must ___ forgotten the address.",
+        "answer": "have",
+        "distractors": [],
+        "reason": "A modal takes the base form have, even when the subject is singular.",
+        "cue": "Use have, has or had",
+        "alternates": []
+      }
+    ]
+  }
+]
