@@ -27,6 +27,10 @@ enum GemmaFiles {
 
     static var installed: Bool { present(at: directory) }
 
+    static var hasShaders: Bool {
+        Bundle.main.url(forResource: "mlx", withExtension: "metallib") != nil
+    }
+
     static func validate(at folder: URL) throws {
         guard present(at: folder) else { throw CoachError.notInstalled }
         for file in requiredFiles where file.hasSuffix(".json") {

@@ -45,4 +45,12 @@ struct AppTests {
         #expect(CoachSelection.apple.engines == [.apple])
         #expect(CoachSelection.gemma.engines == [.gemma])
     }
+
+    @Test func firstLaunchSelectsGemmaIfAppleIsUnavailable() {
+        #expect(CoachSelection.initial(saved: nil, appleAvailable: false, gemmaAvailable: true) == .gemma)
+        #expect(CoachSelection.initial(saved: nil, appleAvailable: true, gemmaAvailable: true) == .apple)
+        #expect(CoachSelection.initial(saved: nil, appleAvailable: false, gemmaAvailable: false) == .apple)
+        #expect(CoachSelection.initial(saved: "Both", appleAvailable: false, gemmaAvailable: true) == .compare)
+        #expect(CoachSelection.initial(saved: "Apple", appleAvailable: false, gemmaAvailable: true) == .apple)
+    }
 }

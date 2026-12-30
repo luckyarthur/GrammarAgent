@@ -13,6 +13,11 @@ enum CoachSelection: String, CaseIterable, Identifiable {
     case gemma = "Gemma"
     case compare = "Both"
     var id: String { rawValue }
+    static func initial(saved: String?, appleAvailable: Bool, gemmaAvailable: Bool) -> Self {
+        if let saved, let preference = Self(rawValue: saved) { return preference }
+        return !appleAvailable && gemmaAvailable ? .gemma : .apple
+    }
+
     var engines: [Engine] {
         switch self {
         case .apple: return [.apple]

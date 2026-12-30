@@ -1,78 +1,37 @@
-# Pocket Grammar · Offline MLX and Apple Foundation Models
+# PocketGrammar Offline for iPhone
 
-Choose Apple Foundation Models, Gemma 3 1B via MLX, or Both in Coach. Gemma can run independently of Apple Intelligence on a supported physical iPhone. It loads Gemma directly from the signed app bundle. iOS manages Apple's system model separately.
+Download the complete [GrammarAgent ZIP](https://github.com/luckyarthur/GrammarAgent/archive/refs/heads/main.zip), extract it, and open **PocketGrammarOffline/PocketGrammar.xcodeproj**. Keep the folder together. A regular Git clone also works.
 
-**Run the setup before opening Xcode.** This directory includes the iOS app and three cached Swift source archives. It still needs the transitive Swift dependencies, MLX C and C++ sources, and seven Gemma files. The Mac that prepares it needs network access once. A completed folder can then be copied to an offline Mac.
+This folder contains the SwiftUI app, the Apple Foundation Models coach, Gemma 3 1B in 4-bit MLX format, the tokenizer, all 12 local Swift packages, MLX native sources and compiled iPhone shaders. **No Git LFS, package fetch, model download, API key or setup script is needed.** Xcode may still need an internet connection for initial device support and code signing.
 
-## 1. Prepare the folder once
+## Run on your iPhone
 
-Use a Mac with Python 3.9 or later, curl and a full installation of Xcode with Swift 6.2, such as Xcode 26.3. Allow several GB for sources, the model, and Xcode build products. From the root of your GrammarAgent checkout, run the following commands in Terminal.
+1. Use a Mac with Xcode 26.3 or a compatible newer Xcode, the iOS SDK and a physical iPhone running iOS 26 or later. Gemma needs a supported Metal device with enough available memory. Allow space for the checkout, Xcode build products and the model on your phone.
+2. Open the Xcode project above. Select the **PocketGrammar** scheme. The separate Package.swift tests the study logic.
+3. Under the **PocketGrammar** app target, open **Signing & Capabilities**. Select your own team, including a Personal Team if applicable, and leave automatic signing on. The default identifier uses the selected team. If Xcode reports an identifier conflict, enter a unique one. Select a team for PocketGrammarTests too if running tests on the phone.
+4. Connect the unlocked iPhone with a data cable. Select it as the run destination, complete any pairing or Developer Mode prompts, and press **Command–R**. Xcode builds the local packages on the first run. If prompted, review the local MLXHuggingFaceMacros tokenizer macro before enabling it.
+5. Open **Grammar MLX → Coach → Gemma → Try an example → Check my sentence**. The first request verifies the weights and loads the model. Try it again after relaunching in airplane mode to check offline operation.
 
-~~~sh
-cd PocketGrammarOffline
-python3 Tools/prepare.py --fetch
-python3 Tools/prepare.py --check
-~~~
+## Choose a coach
 
-Wait for **Local inputs verified**. The first command downloads missing materials, verifies them, and prepares local paths. The second command checks the folder without downloading anything. Both commands return a nonzero exit code if either part is incomplete. The check does not compile the app.
+- **Gemma** runs locally through MLX. It works independently of Apple Intelligence eligibility. Gemma inference is disabled in the simulator.
+- **Apple** uses the on-device system model when iOS grants access. A deviceNotEligible result affects this option.
+- **Both** runs the coaches in sequence and shows each result separately. Study and Review also work without either coach.
 
-If GitHub or Hugging Face is blocked on your development Mac, prepare the folder on another connected Mac and copy the complete folder back. Keep the files in `Vendor/` and `Models/Gemma/`. The temporary `.cache/` directory can be left behind. Run `python3 Tools/prepare.py --check` again after the transfer. A USB drive or AirDrop works without Git LFS.
+On first launch, the app selects Gemma if the Apple model is unavailable and the local files are present. Later launches respect your selection. **Coach → Model settings** shows local availability and license information.
 
-### When you already have a Gemma download
+## Offline build and troubleshooting
 
-Use the [exact model snapshot](https://huggingface.co/mlx-community/gemma-3-1b-it-qat-4bit/tree/15fed4eafb456c6fcb2a1165f19ac609670ed14b). The directory must directly contain the seven files listed in `Tools/gemma.json`. Replace the example path below. The model import uses local files only.
+The Xcode phase **Assemble and verify Gemma** reads the numbered pieces in Models/Weights and the metadata in Models/Gemma. It restores the original weights and tokenizer directly into the app bundle and verifies all seven SHA-256 checksums. It never writes model files into the source checkout. The pinned version is recorded in Tools/gemma.json.
 
-~~~sh
-python3 Tools/prepare.py --fetch --only model --model-dir "$HOME/Downloads/my-gemma-snapshot"
-python3 Tools/prepare.py --fetch --only packages
-python3 Tools/prepare.py --check
-~~~
+- For a missing part or checksum failure, extract a fresh copy of the complete ZIP. Run `python3 Tools/prepare.py --check` from this folder for an optional offline integrity check. This command only reads files.
+- The iOS Metal library in Seed/Metal was built from the nine MLX shaders in mlx-swift 0.31.4 with Apple Metal 3.2. The local package skips duplicate compilation. If Xcode asks about the Metal Toolchain, try **Continue without Downloading**. If your Xcode version requires it, install it from **Xcode → Settings → Components**.
+- Run `swift test` for study logic or **Command–U** for the app tests. A physical-device response is the end-to-end inference check.
 
-### When a connection fails
+## Model terms and third-party software
 
-- Rerun `--fetch` after connectivity returns. Completed downloads are cached. The weights download attempts to resume if the server supports byte ranges.
-- If curl reports a proxy connection error, check the proxy settings in your Terminal session. Test access to [GitHub archives](https://codeload.github.com/apple/swift-numerics/tar.gz/1.0.2) and the [model config](https://huggingface.co/mlx-community/gemma-3-1b-it-qat-4bit/resolve/15fed4eafb456c6fcb2a1165f19ac609670ed14b/config.json) from the setup Mac.
-- If a GitHub archive repeatedly fails, use the URL printed by the script and place the downloaded tarball in `.cache/archives/` under the corresponding `name-version.tar.gz` or `name-commit.tar.gz` filename. For example, the first missing package is `swift-numerics-1.0.2.tar.gz`. Rerun `--fetch`.
-- Setup preserves existing files in `Models/Gemma` and checks an existing `Vendor` folder. If the check finds damage, back up the affected file or move the generated Vendor directory aside before retrying. A Git LFS pointer needs `git lfs pull` in its repository.
+Use and redistribution of the Gemma files are subject to the [model license](Models/Gemma/License.md), [Gemma Terms of Use](Models/Gemma/Terms.md) including section 3.2, and [Prohibited Use Policy](Models/Gemma/Prohibited-Use.md). You must comply with the stated use restrictions and applicable law. Keep the [Notice](Models/Gemma/Notice) and the agreement with any redistribution. The model bytes are unchanged from the [MLX community snapshot](https://huggingface.co/mlx-community/gemma-3-1b-it-qat-4bit/tree/15fed4eafb456c6fcb2a1165f19ac609670ed14b).
 
-## 2. Build for the iPhone
+[Third-party software notices](Models/Gemma/ThirdPartyNotices.txt) and licenses are included. Vendor/sources.json records the dependency versions, local references and checksums. The manifests use local paths. The swift-crypto and swift-transformers library targets are included without their upstream test fixtures. The optional Xet transport is omitted from swift-huggingface 0.9.0. If updating MLX, rebuild its matching Metal library and update its checksum.
 
-1. In **Xcode → Settings → Components**, install **Metal Toolchain** if missing. The setup script does not install Xcode components. Use Xcode with device support for your iOS version.
-2. Open `PocketGrammar.xcodeproj`. Choose the **PocketGrammar** scheme. The standalone `Package.swift` is for StudyCore tests only.
-3. In the **PocketGrammar** app target under **Signing & Capabilities**, choose your team and a unique bundle ID. This copy uses a separate development bundle ID to keep it independent of the original app. Select a team on **PocketGrammarTests** too if running device tests.
-4. Select your paired physical iPhone, unlock it and press **Command–R**. If Xcode prompts about a tokenizer macro, review the vendored MLX code before enabling it.
-5. In **Coach**, choose **Gemma** and send a sentence. The first request verifies the weights and loads the model. Try again after relaunching in airplane mode. **Release from memory** leaves the bundled model intact. To change the weights, rebuild the app.
-
-Apple still requires an available system model. In Both mode the coaches run in sequence. A failure from one coach leaves the other reply visible. The simulator can exercise the course and UI. Gemma inference is disabled there.
-
-## 3. Optional Git storage
-
-You can use the completed folder locally without Git. For GitHub, the [weights alone are about 733 MB](https://huggingface.co/mlx-community/gemma-3-1b-it-qat-4bit/blob/main/model.safetensors). GitHub [blocks ordinary files larger than 100 MiB](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github). Install [Git LFS](https://docs.github.com/en/repositories/working-with-files/managing-large-files/installing-git-large-file-storage) before staging the weights. With Homebrew, run `brew install git-lfs` if needed.
-
-Run these optional commands from `PocketGrammarOffline/` in a checkout where you intend to store the model. The weights already have a Git LFS rule in `.gitattributes`.
-
-~~~sh
-python3 Tools/prepare.py --check
-git rev-parse --show-toplevel
-git lfs install --local
-git add .gitattributes .gitignore README.md Package.swift PocketGrammar.xcodeproj App Sources Tests Tools Seed Vendor Models/Gemma
-git lfs ls-files
-git status --short
-~~~
-
-Confirm that `Models/Gemma/model.safetensors` appears in `git lfs ls-files`, all intended source files are present, and no unrelated or personal files are staged. Then you can commit locally.
-
-~~~sh
-git commit -m "Use local Swift packages and bundle the verified Gemma model"
-~~~
-
-A Git LFS checkout needs the actual model object once. If you need the project on a disconnected machine, transfer the verified folder with its full weight file. A clone containing only the pointer cannot run Gemma.
-
-**Before sharing the model or a bundled app**, review the [Gemma Terms of Use](https://gemma.ai/resources/terms/) including sections 3.1 and 3.2 and the licenses in the source archives. The included `Models/Gemma/Notice` supplies the model notice. Distribution to others also requires the agreement, enforceable use restrictions and appropriate notices for changes. This project does not supply an end-user license agreement. No publication or Git push is part of setup.
-
-## Implementation and verification
-
-- `Seed/` contains mlx-swift 0.31.4, mlx-swift-lm 3.31.4 and swift-transformers 1.3.0 from the original project's pins. `Tools/seeds.json` records their commits and SHA-256 values. The original licenses are included in the source archives.
-- `Tools/prepare.py` fetches GitHub source archives over HTTP/1.1, reads dependencies with `swift package dump-package`, and sets effective dependencies to [local package paths](https://docs.swift.org/main/documentation/packagedescription/package/dependency/package%28path%3A%29/). It uses the standard Hugging Face manifests without the optional Xet transport. It also fills the two MLX submodule directories from the pinned commits. The generated `Vendor/sources.json` records versions, archive hashes and local source checksums. Review new third-party code before building or redistributing it.
-- `Models/Gemma` is a folder resource. The app reads it without an in-app model download. Setup checks JSON format and the pinned SHA-256 for `model.safetensors`. The app checks that hash again before first inference.
-- Run `swift test` to test the study logic without MLX, or **Command–U** in Xcode after setup for the app tests. Verify a full build and real-device inference separately. The project was tested with the cached direct packages, a simulator source type-check, study tests and checks for missing and corrupt model data. Live dependency resolution, device linking and inference remain unverified.
+Never commit your personal signing settings, profiles or credentials. Signing.local.xcconfig is optional and excluded from Git.

@@ -1,0 +1,3 @@
+// For a personal override create Signing.local.xcconfig next to this file.
+// Xcode can also configure the team in Signing & Capabilities.
+#include? "Signing.local.xcconfig"

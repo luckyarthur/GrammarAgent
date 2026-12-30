@@ -20,8 +20,13 @@ struct ModelSettings: View {
                        ready: issue == nil)
                 Text("Gemma runs on a physical iPhone. The app reads its weights from the bundle and checks them before first use.")
                     .font(.callout).foregroundStyle(Palette.subdued)
+                Text("Using Gemma is subject to the Gemma Terms of Use and Prohibited Use Policy.")
+                    .font(.footnote).foregroundStyle(Palette.subdued)
+                NavigationLink("Model terms and open source licenses") {
+                    BundledLicenses()
+                }
                 if let url = URL(string: GemmaFiles.repository) {
-                    Link("View model and license", destination: url).font(.callout)
+                    Link("View model source", destination: url).font(.callout)
                 }
                 if center.activity == .releasing {
                     ProgressView("Releasing model…")
@@ -45,5 +50,29 @@ struct ModelSettings: View {
     private func status(_ text: String, ready: Bool) -> some View {
         Label(text, systemImage: ready ? "checkmark.circle.fill" : "info.circle")
             .font(.callout.weight(.medium)).foregroundStyle(ready ? Palette.leaf : Palette.subdued)
+    }
+}
+
+private struct BundledLicenses: View {
+    private let documents = [
+        ("Model license", "License.md"),
+        ("Gemma notice", "Notice"),
+        ("Gemma Terms of Use", "Terms.md"),
+        ("Prohibited Use Policy", "Prohibited-Use.md"),
+        ("Software notices", "ThirdPartyNotices.txt")
+    ]
+
+    var body: some View {
+        List(documents, id: \.1) { title, name in
+            NavigationLink(title) {
+                ScrollView {
+                    Text(verbatim: (try? String(contentsOf: GemmaFiles.directory.appending(path: name),
+                                                encoding: .utf8)) ?? "Document unavailable.")
+                        .font(.callout).textSelection(.enabled).padding()
+                }
+                .navigationTitle(title)
+                .navigationBarTitleDisplayMode(.inline)
+            }
+        }.navigationTitle("Licenses")
     }
 }

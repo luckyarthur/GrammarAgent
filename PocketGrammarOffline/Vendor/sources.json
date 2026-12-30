@@ -1,0 +1,199 @@
+{
+  "eventsource": {
+    "archiveSHA256": "16a607c888dc0a48930e24eb93eef86cf41dbf6d1854ca86be1d49d4befdf8b8",
+    "bounds": [
+      [
+        "1.0.0",
+        "2.0.0"
+      ]
+    ],
+    "dependencies": [],
+    "ref": "1.0.0",
+    "repo": "mattt/EventSource",
+    "tree": "25c6bc82a460ec00967f4e58e5764c541d30f525136ec14bc9a4c950bc9c2dcc",
+    "version": "1.0.0"
+  },
+  "mlx-swift": {
+    "archiveSHA256": "a1e3a4b41bc408483327ce3a8ff156adfbbb07934a764b3110cccadf307e318e",
+    "bounds": [
+      [
+        "0.31.4",
+        "0.32.0"
+      ]
+    ],
+    "dependencies": [
+      "swift-numerics"
+    ],
+    "ref": "dc43e62d7055353c7f99fa071a4e71d29dfddc44",
+    "repo": "ml-explore/mlx-swift",
+    "sha256": "a1e3a4b41bc408483327ce3a8ff156adfbbb07934a764b3110cccadf307e318e",
+    "submodules": {
+      "mlx": {
+        "archiveSHA256": "cdcdb14c78ce28ef042705a6c88f6cdbf4e4b4f5da6b2281dde64fa6e1c3c23a",
+        "ref": "ce45c52505c8158ea48d2a54e8caae05efd86bfe",
+        "repo": "ml-explore/mlx"
+      },
+      "mlx-c": {
+        "archiveSHA256": "fb8412ce060e0584873d3398c8ad0dd3785b03236cec2488023a7f94451d559c",
+        "ref": "0726ca922fc902c4c61ef9c27d94132be418e945",
+        "repo": "ml-explore/mlx-c"
+      }
+    },
+    "tree": "9b4755e83ee0f0b9e543bc0c8ab29b8b9f3dca56398e8d3473bd92579d0232b1",
+    "version": "0.31.4"
+  },
+  "mlx-swift-lm": {
+    "archiveSHA256": "cf6c7c145e0f8e3620aae599b40b8fb90554c11315eddceab9c447b9e87cf823",
+    "dependencies": [
+      "mlx-swift",
+      "swift-syntax"
+    ],
+    "ref": "bd4b7434e6bdb588c7ef55706ff8904cb7fd4c57",
+    "repo": "ml-explore/mlx-swift-lm",
+    "sha256": "cf6c7c145e0f8e3620aae599b40b8fb90554c11315eddceab9c447b9e87cf823",
+    "tree": "bfd6a0509d86cb0872066841ad1af88bcb77d6ea1f7515b836aab94632ed14e8",
+    "version": "3.31.4"
+  },
+  "swift-asn1": {
+    "archiveSHA256": "c8db74fe60a9b68e1eeadcf22acce08e7cfeb3a426a1e9b67380b650214188cc",
+    "bounds": [
+      [
+        "1.2.0",
+        "2.0.0"
+      ]
+    ],
+    "dependencies": [],
+    "ref": "1.3.1",
+    "repo": "apple/swift-asn1",
+    "tree": "38c6e4a51f7472027ee610dab900ca66121d43b20e991bb413fde792820b70d7",
+    "version": "1.3.1"
+  },
+  "swift-collections": {
+    "archiveSHA256": "7474a23b80a4a86349c747900f6feab8a20be93faa9127e2a09bfa81b831a4b7",
+    "bounds": [
+      [
+        "1.0.0",
+        "2.0.0"
+      ],
+      [
+        "1.0.0",
+        "2.0.0"
+      ]
+    ],
+    "dependencies": [],
+    "ref": "1.2.1",
+    "repo": "apple/swift-collections",
+    "tree": "086f20b0fc011ccaadaa66b05e7387ac4b29950833a8ac86252693269a098d07",
+    "version": "1.2.1"
+  },
+  "swift-crypto": {
+    "archiveSHA256": "fde819d80592cb341080c73ceb6532b961e4ed0ce266a4cfd04e030a1b749eb1",
+    "bounds": [
+      [
+        "3.0.0",
+        "5.0.0"
+      ],
+      [
+        "1.0.0",
+        "5.0.0"
+      ]
+    ],
+    "dependencies": [
+      "swift-asn1"
+    ],
+    "ref": "3.12.3",
+    "repo": "apple/swift-crypto",
+    "tree": "b5958193827da2c52f776107a0b08f5c4837b07b389e48443b8706007169fc77",
+    "version": "3.12.3"
+  },
+  "swift-huggingface": {
+    "archiveSHA256": "8dfa0f3f086d4d7d2bb4a02bc31c0d7ff03b419fef19cce68728c9aa546262e6",
+    "bounds": [
+      [
+        "0.8.1",
+        "1.0.0"
+      ]
+    ],
+    "dependencies": [
+      "eventsource",
+      "swift-crypto"
+    ],
+    "ref": "0.9.0",
+    "repo": "huggingface/swift-huggingface",
+    "tree": "a98f952d7e35b690f835cca0d4ddf9f9c981ac393cd621595c8fa37935fae767",
+    "version": "0.9.0"
+  },
+  "swift-jinja": {
+    "archiveSHA256": "2e8bc0172d494d1e1780c28312168acb7e141e1d0e168d2ccd1bf5cd4e78d307",
+    "bounds": [
+      [
+        "2.0.0",
+        "3.0.0"
+      ]
+    ],
+    "dependencies": [
+      "swift-collections"
+    ],
+    "ref": "2.0.0",
+    "repo": "huggingface/swift-jinja",
+    "tree": "daa9aca81f6646a0b6f058f256f23ad26b106edf5c728d5c0bc8abb3bddca4f7",
+    "version": "2.0.0"
+  },
+  "swift-numerics": {
+    "archiveSHA256": "786291c6ff2a83567928d3d8f964c43ff59bdde215f9dedd0e9ed49eb5184e59",
+    "bounds": [
+      [
+        "1.0.0",
+        "2.0.0"
+      ]
+    ],
+    "dependencies": [],
+    "ref": "1.0.2",
+    "repo": "apple/swift-numerics",
+    "tree": "4688cd677b9fa91861622cbd4bb8ba3f950d2ab20f11efe14fe676f017633111",
+    "version": "1.0.2"
+  },
+  "swift-syntax": {
+    "archiveSHA256": "e5a5af9c82c8c192131598dc1242ab6c6bd68718689aa10d36594c187108aaca",
+    "bounds": [
+      [
+        "602.0.0",
+        "604.0.0"
+      ]
+    ],
+    "dependencies": [],
+    "ref": "602.0.0",
+    "repo": "swiftlang/swift-syntax",
+    "tree": "79c5e7dbaf9fed7357fdb849c7a06dbac72988eb0139d06b2324976d6caaf5ec",
+    "version": "602.0.0"
+  },
+  "swift-transformers": {
+    "archiveSHA256": "a0c9f4ac82e87ac9d8fdf064552bcae3222487c045fb0f50e3c3f46fc506f244",
+    "dependencies": [
+      "swift-jinja",
+      "swift-huggingface",
+      "swift-collections",
+      "swift-crypto",
+      "yyjson"
+    ],
+    "ref": "b38443e44d93eca770f2eb68e2a4d0fa100f9aa2",
+    "repo": "huggingface/swift-transformers",
+    "sha256": "a0c9f4ac82e87ac9d8fdf064552bcae3222487c045fb0f50e3c3f46fc506f244",
+    "tree": "1802ef340b48ecdabe27c6de521888a8e85ecf63d072d7b87dc0ae6994fb2c45",
+    "version": "1.3.0"
+  },
+  "yyjson": {
+    "archiveSHA256": "b16246f617b2a136c78d73e5e2647c6f1de1313e46678062985bdcf1f40bb75d",
+    "bounds": [
+      [
+        "0.12.0",
+        null
+      ]
+    ],
+    "dependencies": [],
+    "ref": "0.12.0",
+    "repo": "ibireme/yyjson",
+    "tree": "c928dc1719e21973ee3ee725807f39282b946e60778a4e660576f5bdf6e197d5",
+    "version": "0.12.0"
+  }
+}

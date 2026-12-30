@@ -18,9 +18,9 @@ final class ModelCenter {
     private let gemma = GemmaTutor()
     @ObservationIgnored private var job: Task<Void, Never>?
     private(set) var activity: Activity?
-    private(set) var installed = GemmaFiles.installed
+    private(set) var installed: Bool
     private(set) var inMemory = false
-    private(set) var appleIssue = AppleTutor.issue
+    private(set) var appleIssue: String?
     private(set) var stopping = false
     private(set) var owner: UUID?
     private(set) var replies: [CoachReply] = []
@@ -29,12 +29,17 @@ final class ModelCenter {
     }
 
     init() {
-        let saved = UserDefaults.standard.string(forKey: Self.preference) ?? ""
-        selection = CoachSelection(rawValue: saved) ?? .apple
+        let saved = UserDefaults.standard.string(forKey: Self.preference)
+        let issue = AppleTutor.issue
+        let hasFiles = GemmaFiles.installed
+        appleIssue = issue
+        installed = hasFiles
+        selection = .initial(saved: saved, appleAvailable: issue == nil,
+                             gemmaAvailable: Self.supportsGemma && hasFiles && GemmaFiles.hasShaders)
     }
 
     var busy: Bool { activity != nil }
-    var supportsGemma: Bool {
+    private static var supportsGemma: Bool {
         #if targetEnvironment(simulator)
         return false
         #else
@@ -51,7 +56,8 @@ final class ModelCenter {
         switch engine {
         case .apple: return appleIssue
         case .gemma:
-            if !supportsGemma { return "Use a physical iPhone to run Gemma." }
+            if !Self.supportsGemma { return "Use a physical iPhone to run Gemma." }
+            if !GemmaFiles.hasShaders { return "The MLX shader library is missing. Rebuild with mlx.metallib in Copy Bundle Resources." }
             return installed ? nil : "Gemma is missing from the app bundle. Prepare the local files and rebuild."
         }
     }

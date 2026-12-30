@@ -8,3 +8,9 @@ xcuserdata/
 __pycache__/
 *.pyc
 *.part
+/Signing.local.xcconfig
+/Models/Gemma/model.safetensors
+/Models/Gemma/tokenizer.json
+*.mobileprovision
+*.p12
+*.p8
